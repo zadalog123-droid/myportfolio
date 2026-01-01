@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AFZAAL YASIN | EXECUTIVE PORTFOLIO</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Montserrat:wght@200;400;600&display=swap');
+
+        :root {
+            --primary-bg: #0f0f0f;
+            --secondary-bg: #1a1a1a;
+            --gold: #c5a059;
+            --gold-light: #e2c28d;
+            --text-light: #ffffff;
+            --text-muted: #a0a0a0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--primary-bg);
+            color: var(--text-light);
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.7;
+        }
+
+        /* Luxury Header */
+        header {
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            border-bottom: 1px solid rgba(197, 160, 89, 0.2);
+            background: radial-gradient(circle at center, #1a1a1a 0%, #0f0f0f 100%);
+        }
+
+        .pre-title {
+            color: var(--gold);
+            letter-spacing: 5px;
+            font-size: 0.8rem;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(3rem, 10vw, 6rem);
+            font-weight: 700;
+            line-height: 1;
+            margin-bottom: 20px;
+        }
+
+        .accent-line {
+            width: 60px;
+            height: 2px;
+            background: var(--gold);
+            margin-bottom: 20px;
+        }
+
+        /* Layout Sections */
+        section {
+            padding: 100px 10%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-label {
+            color: var(--gold);
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 50px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .section-label::after {
+            content: "";
+            height: 1px;
+            background: rgba(197, 160, 89, 0.3);
+            flex-grow: 1;
+        }
+
+        /* About & Info Grid */
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+        }
+
+        .about-text {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.8rem;
+            color: var(--gold-light);
+            font-style: italic;
+        }
+
+        /* Skills & Education Cards */
+        .premium-card {
+            background: var(--secondary-bg);
+            padding: 40px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: 0.5s;
+        }
+
+        .premium-card:hover {
+            border-color: var(--gold);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .skill-item {
+            list-style: none;
+            margin-bottom: 15px;
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+            padding-bottom: 5px;
+        }
+
+        .skill-item span { color: var(--gold); }
+
+        /* Projects Section */
+        .project-row {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .project-box h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.5rem;
+            color: var(--gold);
+            margin-bottom: 10px;
+        }
+
+        /* Contact Section */
+        .contact-wrap {
+            text-align: center;
+            padding: 100px 0;
+            background: #141414;
+        }
+
+        .contact-btn {
+            display: inline-block;
+            padding: 15px 40px;
+            border: 1px solid var(--gold);
+            color: var(--gold);
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: 0.3s;
+            margin-top: 30px;
+        }
+
+        .contact-btn:hover {
+            background: var(--gold);
+            color: var(--primary-bg);
+        }
+
+        @media (max-width: 768px) {
+            .info-grid { grid-template-columns: 1fr; gap: 40px; }
+            h1 { font-size: 3.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <p class="pre-title">Strategic Intelligence</p>
+        <h1>AFZAAL YASIN</h1>
+        <div class="accent-line"></div>
+        <p style="letter-spacing: 3px; font-weight: 200; color: var(--text-muted);">FINANCIAL ANALYST • DATA ARCHITECT</p>
+    </header>
+
+    <section>
+        <div class="info-grid">
+            <div class="about-text">
+                "Precision in calculation, strategy in execution. I bridge the analytical rigors of Mathematics with the dynamic needs of modern finance and web technology."
+            </div>
+            <div>
+                <p style="color: var(--text-muted);">
+                    With a multidisciplinary background ranging from a Pharmacy diploma to a degree in Mathematics, I bring a unique biological and logical perspective to data. As a Laravel developer and financial analyst, I don't just process numbers—I build the systems that drive them.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <p class="section-label">EXPERTISE & EDUCATION</p>
+        <div class="info-grid">
+            <div class="premium-card">
+                <h2 style="margin-bottom: 20px; font-family: 'Cormorant Garamond';">Technical Proficiency</h2>
+                <li class="skill-item">Mathematics & Logic <span>Core</span></li>
+                <li class="skill-item">Laravel Development <span>Advanced</span></li>
+                <li class="skill-item">Python & Machine Learning <span>Expert</span></li>
+                <li class="skill-item">Power BI & Excel <span>Specialist</span></li>
+                <li class="skill-item">MATLAB & AutoCAD <span>Certified</span></li>
+            </div>
+            <div class="premium-card">
+                <h2 style="margin-bottom: 20px; font-family: 'Cormorant Garamond';">Academic Foundation</h2>
+                <p><strong>Bachelor in Mathematics</strong></p>
+                <p style="color: var(--text-muted); margin-bottom: 15px;">Lead Institution</p>
+                <p><strong>Pharmacy Diploma</strong></p>
+                <p style="color: var(--text-muted); margin-bottom: 15px;">Medical Sciences Core</p>
+                <p><strong>Machine Learning</strong></p>
+                <p style="color: var(--text-muted);">BZU Research Hub</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <p class="section-label">SIGNATURE PROJECTS</p>
+        <div class="project-row">
+            <div class="project-box">
+                <h3>LARAVEL SYSTEMS</h3>
+                <p style="color: var(--text-muted);">Architecting scalable web applications with high-performance backends.</p>
+            </div>
+            <div class="project-box">
+                <h3>EQUITY RESEARCH</h3>
+                <p style="color: var(--text-muted);">Detailed financial auditing and market valuation for corporate entities.</p>
+            </div>
+            <div class="project-box">
+                <h3>SITE OPERATIONS</h3>
+                <p style="color: var(--text-muted);">Overseeing technical site operations with a focus on data-driven efficiency.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="contact-wrap">
+        <p class="pre-title">Direct Inquiries</p>
+        <h2 style="font-family: 'Cormorant Garamond'; font-size: 2.5rem;">zadalog123@gmail.com</h2>
+        <p style="margin-top: 10px;">+92 303 9820387</p>
+        <a href="mailto:zadalog123@gmail.com" class="contact-btn">Request Consultation</a>
+    </div>
+
+</body>
+</html>
